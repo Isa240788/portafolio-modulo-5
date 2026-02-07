@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CryptoDash | Portafolio Bursátil</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <section class="app-wrapper">
+        <aside class="sidebar" id="sidebar">
+            <article class="logo">📈 FinchTech</article>
+            <nav>
+                <ul>
+                    <li class="active">Panel Principal</li>
+                    <li>Mi Billetera</li>
+                    <li>Historial</li>
+                </ul>
+
+                <div class="sidebar-filter">
+                    <input id="filtroMercado" type="text" placeholder="Buscar activo..."/>
+                    <span id="btnClearFiltro" class="clear-filter">✕</span>
+                </div>
+
+            </nav>
+        </aside>
+
+        <main class="content">
+            <header>
+                <button id="btnToggle" class="btn-toggle">☰</button>
+                <h2>Mercado en Vivo</h2>
+                <button id="btnActualizar" class="btn-refresh">Actualizar Precios</button>
+            </header>
+
+            <div id="loader" class="hidden">Cargando datos del mercado ⏳...</div>
+            
+            <table class="market-table">
+                <thead>
+                    <tr>
+                        <th>Moneda</th>
+                        <th>Precio</th>
+                        <th>24h</th>
+                        <th>Market Cap</th>
+                    </tr>
+                </thead>
+                <tbody id="market-body"></tbody>
+            </table>
+        </main>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
